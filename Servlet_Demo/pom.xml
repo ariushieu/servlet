@@ -5,9 +5,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.exam</groupId>
-    <artifactId>Servlet_2</artifactId>
+    <artifactId>Servlet_Demo</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>Servlet_2</name>
+    <name>Servlet_Demo</name>
     <packaging>war</packaging>
 
     <properties>
